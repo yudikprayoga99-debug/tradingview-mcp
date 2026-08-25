@@ -84,6 +84,8 @@ The MCP server only loads when Claude Code starts. After adding the config:
 2. Relaunch Claude Code
 3. The tradingview MCP server should connect automatically
 
+**One-click alternative (Windows):** `scripts\start_session.bat` chains Step 3 and Step 4 into a single command — it launches TradingView with CDP debugging, waits for it to be ready, then opens Claude Code in the same window. Point a desktop shortcut at it (`scripts\start_session.bat`, "Start in" set to the repo folder) to start a full session with one double-click.
+
 ## Step 5: Verify Connection
 
 Use the `tv_health_check` tool. Expected response:
